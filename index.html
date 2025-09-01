@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool-Samurai - Home</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom CSS & Font Configuration -->
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .accent-blue { background-color: #457b9d; }
+        .hover\:accent-blue-dark:hover { background-color: #37637d; }
+        .text-accent-blue { color: #457b9d; }
+        .shadow-accent-blue-200 { box-shadow: 0 10px 15px -3px rgba(69, 123, 157, 0.2), 0 4px 6px -2px rgba(69, 123, 157, 0.05); }
+        .ring-accent-blue { --tw-ring-color: #457b9d; }
+        html { scroll-behavior: smooth; }
+        .section-padding { padding-top: 4rem; padding-bottom: 4rem; }
+        @media (min-width: 768px) {
+            .section-padding { padding-top: 5rem; padding-bottom: 5rem; }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-[#f1faee] text-slate-800">
+    <!-- Navigation Bar -->
+    <nav class="bg-white bg-opacity-90 backdrop-blur-sm shadow-xl p-6 sticky top-0 z-50 rounded-b-3xl">
+        <div class="container mx-auto flex justify-between items-center">
+            <!-- Logo Section -->
+            <div class="flex items-center">
+                <a href="#home" class="font-bold text-3xl md:text-4xl text-accent-blue hover:text-blue-700 transition-colors duration-300 ease-in-out">
+                    Cool<span class="text-slate-800">Samurai</span>
+                </a> 
+
+
+            </div>
+            <!-- Nav Links -->
+            <div class="hidden md:flex space-x-7 items-center">
+                <a href="#home" class="text-lg font-medium text-slate-700 hover:text-accent-blue transition-colors duration-300 ease-in-out">Home</a>
+                <a href="#menu-page" class="text-lg font-medium text-slate-700 hover:text-accent-blue transition-colors duration-300 ease-in-out">Menu</a>
+                <a href="#gallery" class="text-lg font-medium text-slate-700 hover:text-accent-blue transition-colors duration-300 ease-in-out">Gallery</a>
+                <a href="#reservation" class="text-lg font-medium text-slate-700 hover:text-accent-blue transition-colors duration-300 ease-in-out">Reservation</a>
+                <a href="#import" class="text-lg font-medium text-slate-700 hover:text-accent-blue transition-colors duration-300 ease-in-out">Import</a>
+                <a href="#contact" class="text-lg font-medium text-slate-700 hover:text-accent-blue transition-colors duration-300 ease-in-out">Contact</a>
+            </div>
+            <!-- Mobile Menu Button (Hamburger) -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-slate-800 hover:text-accent-blue focus:outline-none transition-colors duration-300">
+                    <svg class="w-9 h-9" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="md:hidden hidden mt-4 space-y-3 px-2 text-center bg-white rounded-lg py-4 shadow-inner">
+            <a href="#home" class="block px-4 py-2 text-lg font-medium text-slate-700 hover:bg-slate-100 rounded-xl transition-colors duration-300">Home</a>
+            <a href="#menu-page" class="block px-4 py-2 text-lg font-medium text-slate-700 hover:bg-slate-100 rounded-xl transition-colors duration-300">Menu</a>
+            <a href="#gallery" class="block px-4 py-2 text-lg font-medium text-slate-700 hover:bg-slate-100 rounded-xl transition-colors duration-300">Gallery</a>
+            <a href="#reservation" class="block px-4 py-2 text-lg font-medium text-slate-700 hover:bg-slate-100 rounded-xl transition-colors duration-300">Reservation</a>
+            <a href="#import" class="block px-4 py-2 text-lg font-medium text-slate-700 hover:bg-slate-100 rounded-xl transition-colors duration-300">Import</a>
+            <a href="#contact" class="block px-4 py-2 text-lg font-medium text-slate-700 hover:bg-slate-100 rounded-xl transition-colors duration-300">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="container mx-auto px-4 py-16 md:py-20 flex flex-col items-center justify-center min-h-screen-minus-header">
+            <div class="text-center mb-16 md:mb-24">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 mb-6 leading-tight drop-shadow-md">
+                    Taste the <span class="text-accent-blue">Excellence</span>
+                </h1>
+                <p class="text-lg md:text-xl text-slate-600 max-w-4xl mx-auto mb-10">
+                    Experience culinary artistry where tradition meets innovation. Every dish is a story, crafted with passion and the finest ingredients.
+                </p>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <a href="#menu-page" class="accent-blue hover:accent-blue-dark text-white font-bold py-3 px-8 md:py-4 md:px-10 rounded-full shadow-lg transform hover:scale-105 transition duration-300 ease-in-out">
+                        Explore Our Menu
+                    </a>
+                    <a href="#reservation" class="bg-white hover:bg-slate-100 text-slate-800 font-bold py-3 px-8 md:py-4 md:px-10 rounded-full shadow-lg transform hover:scale-105 transition duration-300 ease-in-out">
+                        Reserve a Table
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 md:gap-12 mb-16">
+                <div class="bg-white p-8 rounded-3xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2">
+                    <h2 class="text-3xl font-bold text-accent-blue mb-4 text-center">Our Menu</h2>
+                    <p class="text-slate-600 mb-8 text-center">A curated collection of dishes and beverages, from classic comfort food to modern culinary creations.</p>
+                    <a href="#menu-page" class="block text-center bg-slate-200 hover:accent-blue text-slate-800 hover:text-white font-semibold py-3 px-6 rounded-full transition-all duration-300 ease-in-out">View Menu</a>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2">
+                    <h2 class="text-3xl font-bold text-accent-blue mb-4 text-center">Gallery</h2>
+                    <p class="text-slate-600 mb-8 text-center">A visual journey through our finest dishes and the elegant ambiance of our dining space.</p>
+                    <a href="#gallery" class="block text-center bg-slate-200 hover:accent-blue text-slate-800 hover:text-white font-semibold py-3 px-6 rounded-full transition-all duration-300 ease-in-out">See Gallery</a>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2">
+                    <h2 class="text-3xl font-bold text-accent-blue mb-4 text-center">Reservations</h2>
+                    <p class="text-slate-600 mb-8 text-center">Secure your perfect spot for a memorable dining experience. Book your table effortlessly.</p>
+                    <a href="#reservation" class="block text-center bg-slate-200 hover:accent-blue text-slate-800 hover:text-white font-semibold py-3 px-6 rounded-full transition-all duration-300 ease-in-out">Book Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu-page" class="section-padding container mx-auto px-4 min-h-screen-minus-header">
+            <div class="text-center mb-16">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 mb-6 leading-tight drop-shadow-md">
+                    Our <span class="text-accent-blue">Menu</span>
+                </h1>
+                <p class="text-lg md:text-xl text-slate-600 max-w-4xl mx-auto mb-10">
+                    A selection of our finest food and drink items, crafted with care for an unforgettable experience.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 md:gap-12">
+                <a href="#food-items" class="group block">
+                    <div class="bg-white p-8 rounded-3xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2 text-center">
+                        <h2 class="text-3xl font-bold text-accent-blue mb-4 transition-colors duration-300 group-hover:text-blue-700">Food Items</h2>
+                        <p class="text-slate-600 mb-8">Explore our selection of appetizers, entrées, and desserts for every meal of the day.</p>
+                        <span class="inline-block bg-slate-200 group-hover:accent-blue text-slate-800 group-hover:text-white font-semibold py-3 px-6 rounded-full transition-all duration-300 ease-in-out">View Food Menu</span>
+                    </div>
+                </a>
+                <a href="#drinks-items" class="group block">
+                    <div class="bg-white p-8 rounded-3xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2 text-center">
+                        <h2 class="text-3xl font-bold text-accent-blue mb-4 transition-colors duration-300 group-hover:text-blue-700">Drink Items</h2>
+                        <p class="text-slate-600 mb-8">Browse our curated list of refreshing beverages, including juices, sodas, and coffee.</p>
+                        <span class="inline-block bg-slate-200 group-hover:accent-blue text-slate-800 group-hover:text-white font-semibold py-3 px-6 rounded-full transition-all duration-300 ease-in-out">View Drink Menu</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Food Items Section -->
+        <section id="food-items" class="section-padding container mx-auto px-4 min-h-screen-minus-header">
+            <div class="text-center mb-16">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 mb-6 leading-tight drop-shadow-md">
+                    Our <span class="text-accent-blue">Food</span> Items
+                </h1>
+                <p class="text-lg md:text-xl text-slate-600 max-w-4xl mx-auto mb-10">
+                    A collection of our delicious meals, from breakfast to dinner.
+                </p>
+            </div>
+            
+            <h2 class="text-4xl font-bold text-accent-blue mb-8">Breakfast</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x250/D2B48C/FFFFFF?text=Pancakes" alt="Fluffy Pancakes" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-2xl font-bold text-accent-blue mb-2">Fluffy Pancakes</h3>
+                    <p class="text-slate-600 mb-4">Served with fresh berries, maple syrup, and a dollop of whipped cream.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-800 font-bold text-xl">$12.99</span>
+                        <button class="accent-blue hover:accent-blue-dark text-white font-semibold py-2 px-6 rounded-full transition-all duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x250/F5DEB3/FFFFFF?text=Omelette" alt="Classic Omelette" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-2xl font-bold text-accent-blue mb-2">Classic Omelette</h3>
+                    <p class="text-slate-600 mb-4">Three-egg omelette with your choice of cheese, vegetables, and ham or bacon.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-800 font-bold text-xl">$11.50</span>
+                        <button class="accent-blue hover:accent-blue-dark text-white font-semibold py-2 px-6 rounded-full transition-all duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x250/8A9A5B/FFFFFF?text=Avocado+Toast" alt="Avocado Toast" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-2xl font-bold text-accent-blue mb-2">Avocado Toast</h3>
+                    <p class="text-slate-600 mb-4">Toasted sourdough topped with mashed avocado, poached egg, and chili flakes.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-800 font-bold text-xl">$10.75</span>
+                        <button class="accent-blue hover:accent-blue-dark text-white font-semibold py-2 px-6 rounded-full transition-all duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="text-4xl font-bold text-accent-blue mb-8">Lunch</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x250/C1D9E7/FFFFFF?text=Gourmet+Burger" alt="Gourmet Burger" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-2xl font-bold text-accent-blue mb-2">Gourmet Burger</h3>
+                    <p class="text-slate-600 mb-4">Juicy beef patty, fresh lettuce, tomato, cheese, and our special sauce on a brioche bun.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-800 font-bold text-xl">$15.99</span>
+                        <button class="accent-blue hover:accent-blue-dark text-white font-semibold py-2 px-6 rounded-full transition-all duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x250/C1E1C1/FFFFFF?text=Club+Sandwich" alt="Classic Club Sandwich" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-2xl font-bold text-accent-blue mb-2">Classic Club Sandwich</h3>
+                    <p class="text-slate-600 mb-4">Layers of turkey, bacon, lettuce, tomato, and mayo on toasted bread.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-800 font-bold text-xl">$13.50</span>
+                        <button class="accent-blue hover:accent-blue-dark text-white font-semibold py-2 px-6 rounded-full transition-all duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x250/F4D7B8/FFFFFF?text=Soup+of+the+Day" alt="Soup of the Day" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-2xl font-bold text-accent-blue mb-2">Soup of the Day</h3>
+                    <p class="text-slate-600 mb-4">Ask your server for today's freshly prepared, comforting soup.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-800 font-bold text-xl">$7.00</span>
+                        <button class="accent-blue hover:accent-blue-dark text-white font-semibold py-2 px-6 rounded-full transition-all duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="text-4xl font-bold text-accent-blue mb-8">Dinner</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x250/C8A2C8/FFFFFF?text=Grilled+Ribeye+Steak" alt="Grilled Ribeye Steak" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-2xl font-bold text-accent-blue mb-2">Grilled Ribeye Steak</h3>
+                    <p class="text-slate-600 mb-4">Perfectly grilled ribeye, served with roasted vegetables and a red wine reduction.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-800 font-bold text-xl">$29.99</span>
+                        <button class="accent-blue hover:accent-blue-dark text-white font-semibold py-2 px-6 rounded-full transition-all duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x250/DDA0DD/FFFFFF?text=Pan-Seared+Salmon" alt="Pan-Seared Salmon" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-2xl font-bold text-accent-blue mb-2">Pan-Seared Salmon</h3>
+                    <p class="text-slate-600 mb-4">Crispy-skinned salmon fillet with lemon-dill sauce and asparagus.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-800 font-bold text-xl">$24.50</span>
+                        <button class="accent-blue hover:accent-blue-dark text-white font-semibold py-2 px-6 rounded-full transition-all duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x250/E9D1E9/FFFFFF?text=Herb+Roasted+Chicken" alt="Herb Roasted Chicken" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-2xl font-bold text-accent-blue mb-2">Herb Roasted Chicken</h3>
+                    <p class="text-slate-600 mb-4">Half roasted chicken marinated in aromatic herbs, served with mashed potatoes.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-800 font-bold text-xl">$21.00</span>
+                        <button class="accent-blue hover:accent-blue-dark text-white font-semibold py-2 px-6 rounded-full transition-all duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Drink Items Section -->
+        <section id="drinks-items" class="section-padding container mx-auto px-4 min-h-screen-minus-header">
+            <div class="text-center mb-16">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 mb-6 leading-tight drop-shadow-md">
+                    Our <span class="text-accent-blue">Drink</span> Items
+                </h1>
+                <p class="text-lg md:text-xl text-slate-600 max-w-4xl mx-auto mb-10">
+                    A selection of our finest beverages to perfectly complement your meal.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x250/A4C2F4/FFFFFF?text=Iced+Coffee" alt="Iced Coffee" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-2xl font-bold text-accent-blue mb-2">Iced Coffee</h3>
+                    <p class="text-slate-600 mb-4">A refreshing cold brew coffee with a hint of cream and your choice of syrup.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-800 font-bold text-xl">$4.50</span>
+                        <button class="accent-blue hover:accent-blue-dark text-white font-semibold py-2 px-6 rounded-full transition-all duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x250/C1E1C1/FFFFFF?text=Fresh+Juice" alt="Freshly Squeezed Juice" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-2xl font-bold text-accent-blue mb-2">Freshly Squeezed Juice</h3>
+                    <p class="text-slate-600 mb-4">Choose from orange, grapefruit, or a mixed berry blend, all made to order.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-800 font-bold text-xl">$5.00</span>
+                        <button class="accent-blue hover:accent-blue-dark text-white font-semibold py-2 px-6 rounded-full transition-all duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-accent-blue-200 transition-all duration-300 ease-in-out transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x250/E1C2E1/FFFFFF?text=Smoothie" alt="Mango Tango Smoothie" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-2xl font-bold text-accent-blue mb-2">Mango Tango Smoothie</h3>
+                    <p class="text-slate-600 mb-4">A creamy and tropical blend of fresh mango, banana, and yogurt.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-800 font-bold text-xl">$6.50</span>
+                        <button class="accent-blue hover:accent-blue-dark text-white font-semibold py-2 px-6 rounded-full transition-all duration-300 ease-in-out">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section-padding container mx-auto px-4 min-h-screen-minus-header">
+            <div class="text-center mb-16">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 mb-6 leading-tight drop-shadow-md">
+                    Our <span class="text-accent-blue">Visual</span> Feast
+                </h1>
+                <p class="text-lg md:text-xl text-slate-600 max-w-4xl mx-auto mb-10">
+                    A glimpse into our culinary creations and the inviting ambiance of The Flavor Hub.
+                </p>
+            </div>
+    
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden group transform hover:scale-105 transition-transform duration-300 ease-in-out">
+                    <img src="https://placehold.co/600x400/D4B89A/FFFFFF?text=Signature+Pasta" alt="Signature Pasta" class="w-full h-64 object-cover object-center group-hover:scale-110 transition-transform duration-500 ease-in-out">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-accent-blue mb-2">Signature Pasta</h3>
+                        <p class="text-slate-600">A classic dish with a modern twist, featuring fresh herbs and homemade sauce.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden group transform hover:scale-105 transition-transform duration-300 ease-in-out">
+                    <img src="https://placehold.co/600x400/A1C4E7/FFFFFF?text=Cozy+Interior" alt="Cozy Interior" class="w-full h-64 object-cover object-center group-hover:scale-110 transition-transform duration-500 ease-in-out">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-accent-blue mb-2">Cozy Interior</h3>
+                        <p class="text-slate-600">Our warm and inviting dining area, perfect for any occasion.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden group transform hover:scale-105 transition-transform duration-300 ease-in-out">
+                    <img src="https://placehold.co/600x400/98C1D9/FFFFFF?text=Fresh+Salad" alt="Fresh Salad" class="w-full h-64 object-cover object-center group-hover:scale-110 transition-transform duration-500 ease-in-out">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-accent-blue mb-2">Garden Fresh Salad</h3>
+                        <p class="text-slate-600">Crisp greens and vibrant vegetables, dressed with our house vinaigrette.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden group transform hover:scale-105 transition-transform duration-300 ease-in-out">
+                    <img src="https://placehold.co/600x400/D9D9D9/4B4B4B?text=Chef+at+Work" alt="Chef at Work" class="w-full h-64 object-cover object-center group-hover:scale-110 transition-transform duration-500 ease-in-out">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-accent-blue mb-2">Our Culinary Team</h3>
+                        <p class="text-slate-600">Witness the passion and precision of our chefs in action.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden group transform hover:scale-105 transition-transform duration-300 ease-in-out">
+                    <img src="https://placehold.co/600x400/A2D2FF/FFFFFF?text=Dessert+Delight" alt="Dessert Delight" class="w-full h-64 object-cover object-center group-hover:scale-110 transition-transform duration-500 ease-in-out">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-accent-blue mb-2">Sweet Temptations</h3>
+                        <p class="text-slate-600">Indulge in our decadent desserts, the perfect end to any meal.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden group transform hover:scale-105 transition-transform duration-300 ease-in-out">
+                    <img src="https://placehold.co/600x400/FFC99C/FFFFFF?text=Exterior+View" alt="Exterior View" class="w-full h-64 object-cover object-center group-hover:scale-110 transition-transform duration-500 ease-in-out">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-accent-blue mb-2">Restaurant Exterior</h3>
+                        <p class="text-slate-600">The inviting facade of The Flavor Hub, welcoming all our guests.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation Section -->
+        <section id="reservation" class="section-padding container mx-auto px-4 min-h-screen-minus-header">
+            <div class="text-center mb-16">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 mb-6 leading-tight drop-shadow-md">
+                    Book Your <span class="text-accent-blue">Table</span>
+                </h1>
+                <p class="text-lg md:text-xl text-slate-600 max-w-4xl mx-auto mb-10">
+                    Ensure your spot at The Flavor Hub by making a reservation in advance.
+                </p>
+            </div>
+    
+            <div class="max-w-xl mx-auto bg-white p-8 rounded-3xl shadow-xl">
+                <h2 class="text-3xl font-bold text-accent-blue mb-6 text-center">Reservation Form</h2>
+                <form id="reservation-form" class="space-y-6">
+                    <div>
+                        <label for="res_name" class="block text-lg font-medium text-slate-700 mb-2">Full Name</label>
+                        <input type="text" id="res_name" name="name" placeholder="John Doe" class="mt-1 block w-full px-4 py-3 border-2 border-slate-200 bg-[#f1faee] rounded-xl shadow-sm text-slate-800 focus:ring-accent-blue focus:border-accent-blue sm:text-lg transition-colors duration-300" required>
+                    </div>
+                    <div>
+                        <label for="res_email" class="block text-lg font-medium text-slate-700 mb-2">Email Address</label>
+                        <input type="email" id="res_email" name="email" placeholder="john.doe@example.com" class="mt-1 block w-full px-4 py-3 border-2 border-slate-200 bg-[#f1faee] rounded-xl shadow-sm text-slate-800 focus:ring-accent-blue focus:border-accent-blue sm:text-lg transition-colors duration-300" required>
+                    </div>
+                    <div>
+                        <label for="res_phone" class="block text-lg font-medium text-slate-700 mb-2">Phone Number</label>
+                        <input type="tel" id="res_phone" name="phone" placeholder="(123) 456-7890" class="mt-1 block w-full px-4 py-3 border-2 border-slate-200 bg-[#f1faee] rounded-xl shadow-sm text-slate-800 focus:ring-accent-blue focus:border-accent-blue sm:text-lg transition-colors duration-300" required>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="res_date" class="block text-lg font-medium text-slate-700 mb-2">Date</label>
+                            <input type="date" id="res_date" name="date" class="mt-1 block w-full px-4 py-3 border-2 border-slate-200 bg-[#f1faee] rounded-xl shadow-sm text-slate-800 focus:ring-accent-blue focus:border-accent-blue sm:text-lg transition-colors duration-300" required>
+                        </div>
+                        <div>
+                            <label for="res_time" class="block text-lg font-medium text-slate-700 mb-2">Time</label>
+                            <input type="time" id="res_time" name="time" class="mt-1 block w-full px-4 py-3 border-2 border-slate-200 bg-[#f1faee] rounded-xl shadow-sm text-slate-800 focus:ring-accent-blue focus:border-accent-blue sm:text-lg transition-colors duration-300" required>
+                        </div>
+                    </div>
+                    <div>
+                        <label for="res_guests" class="block text-lg font-medium text-slate-700 mb-2">Number of Guests</label>
+                        <input type="number" id="res_guests" name="guests" min="1" max="20" value="2" class="mt-1 block w-full px-4 py-3 border-2 border-slate-200 bg-[#f1faee] rounded-xl shadow-sm text-slate-800 focus:ring-accent-blue focus:border-accent-blue sm:text-lg transition-colors duration-300" required>
+                    </div>
+                    <div>
+                        <label for="res_message" class="block text-lg font-medium text-slate-700 mb-2">Special Requests (Optional)</label>
+                        <textarea id="res_message" name="message" rows="4" placeholder="Allergies, seating preference, etc." class="mt-1 block w-full px-4 py-3 border-2 border-slate-200 bg-[#f1faee] rounded-xl shadow-sm text-slate-800 focus:ring-accent-blue focus:border-accent-blue sm:text-lg transition-colors duration-300"></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" class="w-full accent-blue hover:accent-blue-dark text-white font-bold py-4 px-6 rounded-lg shadow-lg transform hover:scale-105 transition duration-300 ease-in-out text-xl">
+                            Confirm Reservation
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Import Section -->
+        <section id="import" class="section-padding container mx-auto px-4 min-h-screen-minus-header">
+            <div class="text-center mb-16">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 mb-6 leading-tight drop-shadow-md">
+                    Our <span class="text-accent-blue">Import</span> System
+                </h1>
+                <p class="text-lg md:text-xl text-slate-600 max-w-4xl mx-auto mb-10">
+                    Discover how The Flavor Hub sources the finest ingredients from around the globe.
+                </p>
+            </div>
+    
+            <div class="bg-white p-8 rounded-3xl shadow-xl mb-12">
+                <h2 class="text-3xl font-bold text-accent-blue mb-6">Why Partner with Us?</h2>
+                <p class="text-lg text-slate-600 mb-4">
+                    At The Flavor Hub, we are committed to bringing you the highest quality ingredients. Our import system is meticulously designed to ensure freshness, ethical sourcing, and sustainability. We partner with trusted suppliers worldwide who share our values for excellence and responsible practices.
+                </p>
+                <ul class="list-disc list-inside text-lg text-slate-600 space-y-2 pl-4">
+                    <li>Direct partnerships with farmers and producers.</li>
+                    <li>Rigorous quality checks at every stage of the supply chain.</li>
+                    <li>Emphasis on organic and fair-trade products where available.</li>
+                    <li>Efficient logistics to maintain optimal freshness during transit.</li>
+                    <li>Adherence to international food safety standards.</li>
+                </ul>
+            </div>
+    
+            <div class="bg-white p-8 rounded-3xl shadow-xl">
+                <h2 class="text-3xl font-bold text-accent-blue mb-6">Contact Information</h2>
+                <div class="space-y-4">
+                    <p class="text-lg text-slate-600">
+                        For detailed documentation or specific inquiries about our import system and certifications, please reach out to us directly.
+                    </p>
+                    <div class="bg-slate-100 p-6 rounded-2xl">
+                        <p class="text-slate-800 font-bold text-lg">Email:</p>
+                        <p class="text-slate-600">info@coolsamurai.com</p>
+                        <p class="text-slate-800 font-bold text-lg mt-4">Phone:</p>
+                        <p class="text-slate-600">(123) 456-7890</p>
+                        <p class="text-slate-800 font-bold text-lg mt-4">Address:</p>
+                        <p class="text-slate-600">123 Business Blvd, Global City, GC 98765</p>
+                    </div>
+                </div>
+                <p class="text-sm text-center text-slate-500 mt-8">
+                    You can also use our general <a href="#contact" class="text-accent-blue hover:underline">contact form</a> to send us a message.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding container mx-auto px-4 min-h-screen-minus-header">
+            <div class="text-center mb-16">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 mb-6 leading-tight drop-shadow-md">
+                    Get in <span class="text-accent-blue">Touch</span>
+                </h1>
+                <p class="text-lg md:text-xl text-slate-600 max-w-4xl mx-auto mb-10">
+                    Have questions, feedback, or interested in importing goods? Contact us using the form below.
+                </p>
+            </div>
+    
+            <div class="max-w-xl mx-auto bg-white p-8 rounded-3xl shadow-xl">
+                <h2 class="text-3xl font-bold text-accent-blue mb-6 text-center">Contact Form</h2>
+                <form id="contact-form" class="space-y-6">
+                    <div>
+                        <label for="contact_name" class="block text-lg font-medium text-slate-700 mb-2">Full Name</label>
+                        <input type="text" id="contact_name" name="name" placeholder="John Doe" class="mt-1 block w-full px-4 py-3 border-2 border-slate-200 bg-[#f1faee] rounded-xl shadow-sm text-slate-800 focus:ring-accent-blue focus:border-accent-blue sm:text-lg transition-colors duration-300" required>
+                    </div>
+                    <div>
+                        <label for="contact_email" class="block text-lg font-medium text-slate-700 mb-2">Email Address</label>
+                        <input type="email" id="contact_email" name="email" placeholder="john.doe@example.com" class="mt-1 block w-full px-4 py-3 border-2 border-slate-200 bg-[#f1faee] rounded-xl shadow-sm text-slate-800 focus:ring-accent-blue focus:border-accent-blue sm:text-lg transition-colors duration-300" required>
+                    </div>
+                    <div>
+                        <label for="contact_phone" class="block text-lg font-medium text-slate-700 mb-2">Phone Number</label>
+                        <input type="tel" id="contact_phone" name="phone" placeholder="(123) 456-7890" class="mt-1 block w-full px-4 py-3 border-2 border-slate-200 bg-[#f1faee] rounded-xl shadow-sm text-slate-800 focus:ring-accent-blue focus:border-accent-blue sm:text-lg transition-colors duration-300">
+                    </div>
+                    <div>
+                        <label for="contact_address" class="block text-lg font-medium text-slate-700 mb-2">Your Address</label>
+                        <textarea id="contact_address" name="address" rows="3" placeholder="123 Main St, City, State, Zip" class="mt-1 block w-full px-4 py-3 border-2 border-slate-200 bg-[#f1faee] rounded-xl shadow-sm text-slate-800 focus:ring-accent-blue focus:border-accent-blue sm:text-lg transition-colors duration-300"></textarea>
+                    </div>
+                    <div>
+                        <label for="product_photo" class="block text-lg font-medium text-slate-700 mb-2">Photo of the Product (Optional)</label>
+                        <input type="file" id="product_photo" name="product_photo" accept="image/*" class="mt-1 block w-full text-slate-800 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:accent-blue file:text-white hover:file:bg-blue-700 transition-colors duration-300">
+                    </div>
+                    <div>
+                        <label for="product_description" class="block text-lg font-medium text-slate-700 mb-2">Description of the Product</label>
+                        <textarea id="product_description" name="product_description" rows="5" placeholder="Please provide details about the product you are interested in importing, including type, quantity, and any specific requirements." class="mt-1 block w-full px-4 py-3 border-2 border-slate-200 bg-[#f1faee] rounded-xl shadow-sm text-slate-800 focus:ring-accent-blue focus:border-accent-blue sm:text-lg transition-colors duration-300" required></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" class="w-full accent-blue hover:accent-blue-dark text-white font-bold py-4 px-6 rounded-lg shadow-lg transform hover:scale-105 transition duration-300 ease-in-out text-xl">
+                            Send Message
+                        </button>
+                    </div>
+                    <p class="text-sm text-center text-slate-500 mt-4">
+                        Note: This form demonstrates client-side functionality. For actual email delivery, this data would need to be sent to a backend server.
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 mt-20 rounded-t-3xl shadow-inner shadow-slate-800/50">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="text-center md:text-left">
+                <h3 class="text-2xl font-bold text-accent-blue mb-4">Location</h3>
+                <p class="text-slate-500 mb-2">123 Foodie Lane, Culinary City, FL 12345</p>
+                <p class="text-slate-500">Phone: (123) 456-7890</p>
+                <div class="mt-4">
+                    <img src="https://placehold.co/300x200/457b9d/FFFFFF?text=Map+Thumbnail" alt="Map thumbnail of the restaurant location" class="w-full h-auto rounded-lg">
+                </div>
+            </div>
+            <div class="text-center">
+                <h3 class="text-3xl font-bold text-accent-blue mb-2">cool samurai</h3>
+                <p class="text-slate-500 text-sm">Experience Culinary Artistry</p>
+                <p class="text-slate-500 text-sm mt-4">&copy; 2025 All rights reserved.</p>
+            </div>
+            <div class="text-center md:text-right">
+                <h3 class="text-2xl font-bold text-accent-blue mb-4">Contact Us</h3>
+                <p class="text-slate-500 mb-2">Email: info@coolsamurai.com</p>
+                <div class="flex justify-center md:justify-end space-x-4 text-slate-500 mt-4">
+                    <a href="#" class="hover:text-accent-blue transition-colors duration-300">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M22.258 1H2.74C1.784 1 1 1.784 1 2.742v18.516C1 22.216 1.784 23 2.742 23h9.096v-7.989h-2.12v-2.584h2.12V9.508c0-2.094 1.272-3.238 3.136-3.238.895 0 1.666.067 1.898.096v2.197h-1.303c-1.026 0-1.229.489-1.229 1.206v1.597h2.576l-.333 2.584h-2.243V23h4.942C22.216 23 23 22.216 23 21.258V2.742C23 1.784 22.216 1 21.258 1z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="hover:text-accent-blue transition-colors duration-300">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.177.062 1.8.236 2.222.463.535.295.945.705 1.24 1.24.227.422.4.996.464 2.228.058 1.267.069 1.647.069 4.85a10 10 0 01-.069 4.85c-.062 1.177-.236 1.8-.463 2.222-.295.535-.705.945-1.24 1.24-.422.227-.996.4-2.228.464-1.267.058-1.647.069-4.85.069s-3.584-.012-4.85-.069c-1.177-.062-1.8-.236-2.222-.463-.535-.295-.945-.705-1.24-1.24-.227-.422-.4-.996-.464-2.228-.058-1.267-.069-1.647-.069-4.85s.012-3.584.069-4.85c.062-1.177.236-1.8.463-2.222.295-.535.705-.945 1.24-1.24.422-.227.996-.4 2.228-.464 1.267-.058 1.647-.069 4.85-.069zm0 2.163c-3.15 0-3.531.01-4.764.065-1.1.048-1.503.2-1.848.384-.436.236-.723.523-.959.759-.236.236-.523.523-.759.959-.184.345-.336.748-.384 1.848-.055 1.233-.065 1.614-.065 4.764s.01 3.531.065 4.764c.048 1.1.2 1.503.384 1.848.236.436.523.723.759.959.236.236.523.523.959.759.345.184.748.336 1.848.384 1.233.055 1.614.065 4.764.065s3.531-.01 4.764-.065c1.1-.048 1.503-.2 1.848-.384.436-.236.723-.523.959-.759.236-.236.523-.523.759-.959.184-.345.336-.748.384-1.848.055-1.233.065-1.614.065-4.764s-.01-3.531-.065-4.764c-.048-1.1-.2-1.503-.384-1.848-.236-.436-.523-.723-.759-.959-.236-.236-.523-.523-.959-.759-.345-.184-.748-.336-1.848-.384-1.233-.055-1.614-.065-4.764-.065zm0 3.737c-3.324 0-6 2.676-6 6s2.676 6 6 6 6-2.676 6-6-2.676-6-6-6zm0 10c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script>
+        // JavaScript for The Flavor Hub website
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobile menu toggle functionality
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            if (mobileMenuButton && mobileMenu) {
+                mobileMenuButton.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+
+            // Function to handle form submission
+            function handleFormSubmit(formId) {
+                const form = document.getElementById(formId);
+                if (form) {
+                    form.addEventListener('submit', (event) => {
+                        event.preventDefault(); // Prevent default form submission
+
+                        const formData = new FormData(form);
+                        const details = {};
+                        for (const [key, value] of formData.entries()) {
+                            if (key === 'product_photo' && value instanceof File) {
+                                details[key] = value.name;
+                            } else {
+                                details[key] = value;
+                            }
+                        }
+
+                        console.log(`Form Submitted from ${formId}:`, details);
+
+                        const submitButton = form.querySelector('button[type="submit"]');
+                        if (submitButton) {
+                            const originalText = submitButton.textContent;
+                            submitButton.textContent = 'Submitted!';
+                            submitButton.classList.remove('accent-blue', 'hover:accent-blue-dark');
+                            submitButton.classList.add('bg-green-600');
+                            submitButton.disabled = true;
+
+                            setTimeout(() => {
+                                form.reset();
+                                submitButton.textContent = originalText;
+                                submitButton.classList.remove('bg-green-600');
+                                submitButton.classList.add('accent-blue', 'hover:accent-blue-dark');
+                                submitButton.disabled = false;
+                            }, 3000);
+                        }
+                    });
+                }
+            }
+
+            // Initialize form handlers for both forms
+            handleFormSubmit('reservation-form');
+            handleFormSubmit('contact-form');
+        });
+    </script>
+</body>
+</html>
